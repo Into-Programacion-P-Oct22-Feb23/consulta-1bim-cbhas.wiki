@@ -13,8 +13,10 @@ Para pedir datos por teclado en Python solo debemos seguir con la siguiente sint
 
 Si deseamos pedir número por teclado para realizar operaciones, es recomendable especificar el tipo de variable, es decir, indicar si esta es de tipo entera (int) o flotante (Float).
 
-     1. nombreVariable= int(input(“Ingresa un entero”))
-     2. nombreVariable= float(input(“Ingresa un flotante o decimal”))
+     1. nombreVariable = int(input(“Ingresa un entero”))
+     2. nombreVariable = float(input(“Ingresa un flotante o decimal”))
+
+De lo contrario, si no se define algún tipo de variable, esta será tomada como cadena. 
     
 
 
