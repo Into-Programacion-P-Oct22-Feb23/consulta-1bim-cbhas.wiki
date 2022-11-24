@@ -9,6 +9,7 @@ Y Python no es la excepción, este lenguaje de programación también posee su l
 **¿Como pedir datos con input?**
 
 Para pedir datos por teclado en Python solo debemos seguir con la siguiente sintaxis.
+
      1. nombreVariable= input(“Mensaje en pantalla”)
 
 
