@@ -36,13 +36,13 @@ Para terminar este tutorial, simplemente me gustaría añadir que en cualquiera 
 
 Por ejemplo, podemos simular el caso de la última sección de la siguiente manera:
 
-1. x = 28
-2. if x < 0:
-3.    print(f'{x} es menor que 0')
-4. else:
-5.    if x > 0:
-6.       print(f'{x} es mayor que 0')
-7. else:
-8.       print('x es 0')
+    1. x = 28
+    2. if x < 0:
+    3.    print(f'{x} es menor que 0')
+    4. else:
+    5.    if x > 0:
+    6.       print(f'{x} es mayor que 0')
+    7. else:
+    8.       print('x es 0')
 
     
