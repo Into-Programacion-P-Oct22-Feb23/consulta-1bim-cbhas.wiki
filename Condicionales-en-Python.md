@@ -31,4 +31,18 @@ En estos casos se usa una sentencia if compuesta, cuya estructura es como se ind
      6. else:
      7.    bloque else (sentencias si todas las condiciones se evalúan a False)
 
+**Sentencias if anidadas**
+Para terminar este tutorial, simplemente me gustaría añadir que en cualquiera de los bloques de sentencias anteriores se puede volver a incluir una sentencia if, o if ... else ... o if ... elif ... else ...
+
+Por ejemplo, podemos simular el caso de la última sección de la siguiente manera:
+
+1. x = 28
+2. if x < 0:
+3.    print(f'{x} es menor que 0')
+4. else:
+5.    if x > 0:
+6.       print(f'{x} es mayor que 0')
+7. else:
+8.       print('x es 0')
+
     
