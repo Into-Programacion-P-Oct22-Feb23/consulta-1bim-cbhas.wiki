@@ -9,4 +9,12 @@ La estructura básica de esta sentencia if es la siguiente:
      1. if condición:
      2.    bloque de código
 
-**Sentencia if...else**
+**Sentencia if ... else**
+Hay ocasiones en que la sentencia if básica no es suficiente y es necesario ejecutar un conjunto de instrucciones o sentencias cuando la condición se evalúa a False.
+
+Para ello se emplea la estructura if ... else... Esta es estructura es como sigue:
+
+     1. if condición:
+     2.    bloque de código (cuando condición se evalúa a True)
+     3. else:
+     4.    bloque de código 2 (cuando condición se evalúa a False)
