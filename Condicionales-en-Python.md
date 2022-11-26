@@ -1,1 +1,2 @@
-Las sentencias condicionales son estructuras que permiten elegir entre la ejecución de una acción u otra. Nos ayudan a controlar el flujo de nuestro programa, decidiendo si unas líneas de código se tienen que ejecutar en función de si se cumplen unas condiciones preestablecidas.
+Las sentencias condicionales son estructuras que permiten elegir entre la ejecución de una acción u otra. 
+* Nos ayudan a controlar el flujo de nuestro programa, decidiendo si unas líneas de código se tienen que ejecutar en función de si se cumplen unas condiciones preestablecidas.
