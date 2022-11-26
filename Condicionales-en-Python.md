@@ -8,3 +8,5 @@ La estructura básica de esta sentencia if es la siguiente:
 
      1. if condición:
      2.    bloque de código
+
+**Sentencia if...else**
