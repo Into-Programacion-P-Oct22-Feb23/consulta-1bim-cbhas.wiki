@@ -13,8 +13,22 @@ La estructura básica de esta sentencia if es la siguiente:
 Hay ocasiones en que la sentencia if básica no es suficiente y es necesario ejecutar un conjunto de instrucciones o sentencias cuando la condición se evalúa a False.
 
 Para ello se emplea la estructura if ... else... Esta es estructura es como sigue:
-
      1. if condición:
      2.    bloque de código (cuando condición se evalúa a True)
      3. else:
      4.    bloque de código 2 (cuando condición se evalúa a False)
+
+**Sentencia if ... elif ... else**
+También es posible que te encuentres situaciones en que una decisión dependa de más de una condición.
+
+En estos casos se usa una sentencia if compuesta, cuya estructura es como se indica a continuación:
+
+     1. if cond1:
+     2.    bloque cond1 (sentencias si se evalúa la cond1 a True)
+     3. elif cond2:
+     4.    bloque cond2 (sentencias si cond1 es False pero cond2 es True)
+     5. ...
+     6. else:
+     7.    bloque else (sentencias si todas las condiciones se evalúan a False)
+
+    
